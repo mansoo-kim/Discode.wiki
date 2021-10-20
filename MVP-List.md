@@ -7,15 +7,15 @@ Discode is a clone of Discord - a social messaging platform where users can crea
 ### 2. Live Chat
 - Users should be able to participate in live chats with other users.
 - Each direct message/conversation and channel should have its own live chat.
-- Users can edit/delete their own messages in the live chat.
+- Users can edit and delete their own messages in the live chat.
 - Users can scroll to view older messages.
 ### 3. Direct Messaging
-- Users can add or delete friends.
+- Users can add and delete friends.
 - Users can initiate private direct messages or group chats with their friends.
 ### 4. Severs
 - Users can create and delete servers.
-- Server owners can add and remove other users from the server.
-- Server owners can set custom icons.
+- Server owners can add users to the server and remove users from the server.
+- Server owners can set custom icons for their severs.
 ### 5. Channels Within Servers
 - Server owners can create and delete channels within servers.
 - Each channel should have it's own live chat.
