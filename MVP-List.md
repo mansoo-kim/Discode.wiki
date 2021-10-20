@@ -17,7 +17,7 @@ Discode is a clone of Discord - a social messaging platform where users can crea
 - Server owners can add users to the server and remove users from the server.
 - Server owners can set custom icons for their severs.
 ### 5. Channels Within Servers
-- Server owners can create and delete channels within servers.
+- Server owners can create and delete channels within their servers.
 - Each channel should have it's own live chat.
 ### 6. Hosting on Heroku
 ### 7. Production README
