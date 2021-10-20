@@ -11,7 +11,7 @@ Discode is a clone of Discord - a social messaging platform where users can crea
 - Users can scroll to view older messages.
 ### 3. Direct Messaging
 - Users can add and delete friends.
-- Users can initiate private direct messages or group chats with their friends.
+- Users can participate in private direct messages or group chats with their friends.
 ### 4. Severs
 - Users can create and delete servers.
 - Server owners can add users to the server and remove users from the server.
