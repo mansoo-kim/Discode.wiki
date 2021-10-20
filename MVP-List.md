@@ -1,4 +1,4 @@
-Discode is a clone of Discord - a social messaging platform where users can create and joins servers to share messages and add friends to send direct messages.
+Discode is a clone of Discord - a social messaging platform where users can create and join servers to share messages and add friends to send direct messages.
 
 ### 1. User Account/Authentication/Demo
 - Users can sign up for new accounts with unique usernames, sign in to existing accounts, and log out if already logged in.
