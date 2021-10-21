@@ -21,8 +21,8 @@
 |Column Name|Data Type|Details|
 |---|---|---|
 | `id` | integer | not null, primary key |
-|  |  |  |
-|  |  |  |
+| `owner_id` | integer | not null, indexed, foreign key |
+| `name` | string | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -30,8 +30,8 @@
 |Column Name|Data Type|Details|
 |---|---|---|
 | `id` | integer | not null, primary key |
-|  |  |  |
-|  |  |  |
+| `server_id` | integer | not null, indexed, foreign key |
+| `name` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
