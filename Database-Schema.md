@@ -1,12 +1,12 @@
 ### `users`
 
-### 'direct_messages'
+### `direct_messages`
 
 ### `servers`
 
 ### `channels`
 
-### 'subscriptions'
+### `subscriptions`
 
 ### `friendships`
 
