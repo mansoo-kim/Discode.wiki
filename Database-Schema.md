@@ -78,5 +78,5 @@
 
 - `messageable_type` are channels and conversations (direct messages)
 - `messageable_id` references `channels` or `conversations` tables
-- index on `[:messageable_type, :messageable_id, :user_id]`
 - `user_id` references `users` table
+- index on `[:messageable_type, :messageable_id, :user_id]`
