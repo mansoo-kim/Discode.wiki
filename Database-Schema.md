@@ -39,8 +39,9 @@
 |Column Name|Data Type|Details|
 |---|---|---|
 | `id` | integer | not null, primary key |
-|  |  |  |
-|  |  |  |
+| `user_id` | integer | not null, indexed, foreign key |
+| `joinable_type` | string | not null, indexed |
+| `joinable_id' | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
