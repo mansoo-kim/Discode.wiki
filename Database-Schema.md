@@ -48,10 +48,10 @@
 | `updated_at` | datetime | not null |
 
 - `joinable_type` are servers, channels, and conversations (direct messages)
-- index on `[:joinable_type, :joinable_id, :user_id]`
-- index on `[:user_id, :joinable_type]`
 - `joinable_id` references `servers`, `channels`, or `conversations` tables
 - `user_id` references `users` table
+- index on `[:joinable_type, :joinable_id, :user_id]`
+- index on `[:user_id, :joinable_type]`
 
 ### `friendships`
 |Column Name|Data Type|Details|
@@ -77,6 +77,6 @@
 | `updated_at` | datetime | not null |
 
 - `messageable_type` are channels and conversations (direct messages)
-- index on `[:messageable_type, :messageable_id, :user_id]`
 - `messageable_id` references `channels` or `conversations` tables
+- index on `[:messageable_type, :messageable_id, :user_id]`
 - `user_id` references `users` table
