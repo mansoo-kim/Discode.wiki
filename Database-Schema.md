@@ -63,6 +63,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - `user1_id` and `user2_id` reference `users` table
+- index on `[:user1_id, :user2_id]`
 
 ### `messages`
 |Column Name|Data Type|Details|
@@ -77,6 +78,5 @@
 
 - `messageable_type` are channels and conversations (direct messages)
 - index on `[:messageable_type, :messageable_id, :user_id]`
-- index on `[:user_id]`
 - `messageable_id` references `channels` or `conversations` tables
 - `user_id` references `users` table
