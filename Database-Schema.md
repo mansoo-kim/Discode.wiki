@@ -12,14 +12,15 @@
 ### `conversations`
 |Column Name|Data Type|Details|
 |---|---|---|
-|  |  |  |
-|  |  |  |
+| id | integer | not null, primary key |
+| name | string |  |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 ### `servers`
 |Column Name|Data Type|Details|
 |---|---|---|
+| id | integer | not null, primary key |
 |  |  |  |
 |  |  |  |
 | `created_at` | datetime | not null |
@@ -28,14 +29,16 @@
 ### `channels`
 |Column Name|Data Type|Details|
 |---|---|---|
+| id | integer | not null, primary key |
 |  |  |  |
 |  |  |  |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-### `subscriptions`
+### `memberships`
 |Column Name|Data Type|Details|
 |---|---|---|
+| id | integer | not null, primary key |
 |  |  |  |
 |  |  |  |
 | `created_at` | datetime | not null |
@@ -44,14 +47,16 @@
 ### `friendships`
 |Column Name|Data Type|Details|
 |---|---|---|
+| id | integer | not null, primary key |
 |  |  |  |
 |  |  |  |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-### 'messages'
+### `messages`
 |Column Name|Data Type|Details|
 |---|---|---|
+| id | integer | not null, primary key |
 |  |  |  |
 |  |  |  |
 | `created_at` | datetime | not null |
