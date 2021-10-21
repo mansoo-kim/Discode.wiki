@@ -41,7 +41,7 @@
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, indexed, foreign key |
 | `joinable_type` | string | not null, indexed |
-| `joinable_id' | integer | not null, indexed, foreign key |
+| `joinable_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -49,8 +49,8 @@
 |Column Name|Data Type|Details|
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `user1_id` | integer | not null, indexed |
-| `user2_id` | integer | not null, indexed |
+| `user1_id` | integer | not null, indexed, foreign key |
+| `user2_id` | integer | not null, indexed, foreign key |
 | `status` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
@@ -59,8 +59,10 @@
 |Column Name|Data Type|Details|
 |---|---|---|
 | `id` | integer | not null, primary key |
-|  |  |  |
-|  |  |  |
+| `sender_id` | integer  | not null, indexed, foreign key |
+| `body` | text | not null |
+| `messageable_type` | string | not null, indexed |
+| `messageable_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
