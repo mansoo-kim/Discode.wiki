@@ -48,8 +48,9 @@
 |Column Name|Data Type|Details|
 |---|---|---|
 | `id` | integer | not null, primary key |
-|  |  |  |
-|  |  |  |
+| `user1_id` | integer | not null, indexed |
+| `user2_id` | integer | not null, indexed |
+| `status` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
