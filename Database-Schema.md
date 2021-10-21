@@ -14,35 +14,46 @@
 |---|---|---|
 |  |  |  |
 |  |  |  |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 ### `servers`
 |Column Name|Data Type|Details|
 |---|---|---|
 |  |  |  |
 |  |  |  |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 ### `channels`
 |Column Name|Data Type|Details|
 |---|---|---|
 |  |  |  |
 |  |  |  |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 ### `subscriptions`
 |Column Name|Data Type|Details|
 |---|---|---|
 |  |  |  |
 |  |  |  |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 ### `friendships`
 |Column Name|Data Type|Details|
 |---|---|---|
 |  |  |  |
 |  |  |  |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 ### 'messages'
 |Column Name|Data Type|Details|
 |---|---|---|
 |  |  |  |
 |  |  |  |
-
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
