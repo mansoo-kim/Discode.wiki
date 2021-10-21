@@ -45,6 +45,10 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+- `joinable_type` are servers, channels, and conversations (direct messages)
+- index on `[:joinable_type, :joinable_id, :user_id]
+- index on `[:user_id, :joinable_type]`
+
 ### `friendships`
 |Column Name|Data Type|Details|
 |---|---|---|
