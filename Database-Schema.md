@@ -35,7 +35,7 @@
 | `name` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
--`server_id` references `servers` table
+- `server_id` references `servers` table
 
 ### `memberships`
 |Column Name|Data Type|Details|
