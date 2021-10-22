@@ -67,7 +67,6 @@
     }
   },
   errors: {
-    createAccount
     login: ["Incorrect username or password."],
     server: ["Server name cannot be blank."]
   },
