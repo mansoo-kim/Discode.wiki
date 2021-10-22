@@ -4,6 +4,6 @@ Welcome to the [Discode]() wiki!
 
 - [MVP List](https://github.com/mansookim/Discode/wiki/MVP-List)
 - [Database Schema](https://github.com/mansookim/Discode/wiki/Database-Schema)
-- [Sample State]()
+- [Sample State](https://github.com/mansookim/Discode/wiki/Sample-State)
 - [Frontend Routes]()
 - [Backend Routes]()
