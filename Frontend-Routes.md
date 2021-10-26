@@ -4,7 +4,8 @@
 - `/register`
   - `RegisterForm` - modal
 ### When logged in:
-- `ServersList` - almost always shown onleft edge when logged in (not shown on splash page), can navigate between servers
+- `ServersList` - usually shown on left edge when logged in (not shown on splash page), can navigate between servers
+- `UserInfo` - usually shown on the bottom below the `ConversationsIndex`/`ChannelsIndex`
 - `/@me`
   - `ConversationsIndex` - always shown on left, has button to show `Friends`
   - `Conversation` - shown if specific conversation is selected
