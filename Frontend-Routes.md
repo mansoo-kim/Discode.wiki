@@ -1,3 +1,6 @@
+### General
+- `/` 
+  - `Splash`
 ### When not logged in:
 - `/login`
   - `SessionForm` - modal
@@ -17,7 +20,3 @@
   - `ChannelsIndex` - always shown on left, can navigate between different channels in this server
   - `MembersIndex` - always shown on right
   - `Channel` - main component that shows messages of the channel
-
-### General
-- `/` 
-  - `Splash`
