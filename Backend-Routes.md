@@ -22,5 +22,10 @@
 - `PATCH /api/channels/:id` - edits channel
 - `DELETE /api/channels/:id` - deletes channel
 ### `messages`
-
+- `GET /api/conversations/:id/messages` - returns all messages in a conversation
+- `GET /api/channels/:id/messages` - returns all messages in a channel
+- `GET /api/messages/:id` - returns message
+- `POST /api/messages` - creates message
+- `PATCH /api/messages/:id` - edits message
+- `DELETE /api/messages/:id` - deletes message
 ### `friendships`
