@@ -4,6 +4,7 @@
 ### `users`
 - `GET /api/users/:id` - returns user's information
 - `POST /api/users` - creates user
+- `GET /api/users/:id/friends` - return user's friends' information
 ### `session`
 - `POST /api/session` - log in
 - `DELETE /api/session` - log out
@@ -31,4 +32,3 @@
 - `POST /api/messages` - creates message
 - `PATCH /api/messages/:id` - edits message
 - `DELETE /api/messages/:id` - deletes message
-### `friendships`
