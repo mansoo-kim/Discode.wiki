@@ -6,7 +6,7 @@
 ### When logged in:
 - `ServersList` - almost always shown onleft edge when logged in (not shown on splash page), can navigate between servers
 - `/@me`
-  - `ConversationsIndex` - always shown on left, has button to show `FriendsList`
+  - `ConversationsIndex` - always shown on left, has button to show `Friends`
   - `Conversation` - shown if specific conversation is selected
   - `Friends` - shown by default
     - `FriendsIndex` - list of friends
