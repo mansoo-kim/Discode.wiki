@@ -8,7 +8,10 @@
 - `POST /api/session` - log in
 - `DELETE /api/session` - log out
 ### `conversations`
-
+- `GET /api/conversations/:id` - returns conversation
+- `POST /api/conversations` - creates conversation
+- `PATCH /api/conversations/:id` - edits conversation
+- `DELETE /api/conversations/:id` - deletes conversation
 ### `servers`
 - `GET /api/servers` - returns all servers
 - `GET /api/servers/:id` - returns server
