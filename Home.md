@@ -6,4 +6,4 @@ Welcome to the [Discode]() wiki!
 - [Database Schema](https://github.com/mansookim/Discode/wiki/Database-Schema)
 - [Sample State](https://github.com/mansookim/Discode/wiki/Sample-State)
 - [Frontend Routes]()
-- [Backend Routes]()
+- [Backend Routes](https://github.com/mansookim/Discode/wiki/Backend-Routes)
