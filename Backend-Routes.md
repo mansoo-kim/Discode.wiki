@@ -30,6 +30,3 @@
 - `POST /api/messages` - creates message
 - `PATCH /api/messages/:id` - edits message
 - `DELETE /api/messages/:id` - deletes message
-### `memberships`
-- `POST /api/memberships` - creates membership
-- `DELETE /api/memberships/:id` - deletes membership
