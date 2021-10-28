@@ -48,8 +48,8 @@
 | **`created_at`** | datetime | not null |
 | **`updated_at`** | datetime | not null |
 
-- `joinable_type` are servers, channels, and conversations (direct messages)
-- `joinable_id` references `servers`, `channels`, or `conversations` tables
+- `joinable_type` are servers, and conversations (direct messages)
+- `joinable_id` references `servers`, or `conversations` tables
 - `user_id` references `users` table
 - index on `[:joinable_type, :joinable_id, :user_id]`
 - index on `[:user_id, :joinable_type]`
