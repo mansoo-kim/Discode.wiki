@@ -24,7 +24,7 @@
 - `PATCH /api/channels/:id` - edits channel
 - `DELETE /api/channels/:id` - deletes channel
 ### `messages`
-- `GET /api/messages/:id` - returns message
+- `GET /api/messages` - returns messages
 - `POST /api/messages` - creates message
 - `PATCH /api/messages/:id` - edits message
 - `DELETE /api/messages/:id` - deletes message
