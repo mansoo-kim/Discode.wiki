@@ -10,6 +10,7 @@
 ### `conversations`
 - `GET /api/conversations` - returns all conversations
 - `GET /api/conversations/:id` - returns conversation and list of users in this conversation
+- `GET /api/conversations/:conversation_id/messages` - returns messages
 - `POST /api/conversations` - creates conversation
 - `PATCH /api/conversations/:id` - edits conversation
 - `DELETE /api/conversations/:id` - deletes conversation
@@ -21,11 +22,11 @@
 - `DELETE /api/servers/:id` - deletes server
 ### `channels`
 - `GET /api/channels/:id` - returns channel and list of users in this channel
+- `GET /api/channels/:channel_id/messages` - returns messages
 - `POST /api/channels` - creates channel
 - `PATCH /api/channels/:id` - edits channel
 - `DELETE /api/channels/:id` - deletes channel
 ### `messages`
-- `GET /api/messages` - returns messages for specified channel/conversation
 - `POST /api/messages` - creates message
 - `PATCH /api/messages/:id` - edits message
 - `DELETE /api/messages/:id` - deletes message
